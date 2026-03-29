@@ -88,7 +88,7 @@ async function callCryptoAPI(message: string) {
   });
   const data = await res.json();
   console.log(data);
-  return <ReactMarkdown>{data.answer}</ReactMarkdown>;
+  return data.answer;
 }
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -397,7 +397,7 @@ function ChatPanel({ tab }: { tab: Tab }) {
                     <LinkIcon /> /index
                   </span>
                 )}
-                {m.text}
+                <ReactMarkdown>{m.text}</ReactMarkdown>
               </div>
             </div>
           ))}
