@@ -1,0 +1,53 @@
+{
+  "symbol": "BTCUSDT",
+  "timestamp": "2026-03-08 07:30:00",
+  "currentPrice": 68241.37,
+  "EMA": {
+    "shortEMA": {
+      "value": 67985.12,
+      "window": "7d"
+    },
+    "longEMA": {
+      "value": 66410.55,
+      "window": "30d"
+    },
+    "signal": "bullish",
+    "interpretation": "Short-term EMA is above the long-term EMA, indicating upward momentum."
+  },
+  "RSI": {
+    "value": 64.28,
+    "signal": "neutral-bullish",
+    "interpretation": "RSI is below the overbought threshold but shows strong buying pressure."
+  },
+  "OBV": {
+    "shortOBV": {
+      "value": 12875432.0,
+      "window": "7d"
+    },
+    "longOBV": {
+      "value": 11890321.0,
+      "window": "30d"
+    },
+    "signal": "bullish",
+    "interpretation": "Rising OBV indicates increasing buying volume supporting the uptrend."
+  },
+  "SD": {
+    "shortSD": {
+      "value": 842.66,
+      "window": "7d"
+    },
+    "longSD": {
+      "value": 1295.43,
+      "window": "30d"
+    },
+    "signal": "decreasing-volatility",
+    "interpretation": "Short-term volatility is lower than the longer-term average, suggesting price stabilization."
+  },
+  "BollingerBands": {
+    "upperBand": 70120.44,
+    "middleBand": 66410.55,
+    "lowerBand": 62700.66,
+    "signal": "approaching-upper-band",
+    "interpretation": "Price is moving closer to the upper band, indicating strong bullish momentum but potential overextension."
+  }
+}
